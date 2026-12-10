@@ -14,12 +14,12 @@
 <h3 align="center" style="color:#ff4124">Random Knights, LLC</h3>
 
   <p align="center">
-    🏫 <a href="https://rand0m.ai">rand0m.ai</a> 2025-2030 🛸 roswell, ga 🍑 <a href="https://randomknights.xyz">ᴚk.xyz</a> + <a href="https://randomknights.llc">ᴚk.llc</a> + <a href="https://randomknights.org">ᴚk.org</a> 🏰
+    🏫 <a href="https://randomknights.ai">ᴚk.ai</a> 2025-2030 🛸 roswell, ga 🍑 <a href="https://randomknights.xyz">ᴚk.xyz</a> + <a href="https://randomknights.llc">ᴚk.llc</a> + <a href="https://randomknights.org">ᴚk.org</a> 🏰
     <br />
-    🌝 <a href="https://randomly.engineering">randomly.engineering</a> & <a href="https://knightly.engineering">knightly.engineering</a> 🌚
+    🌝 <a href="https://randomknights.ai/random1y">random1y</a> & <a href="https://randomknights.ai/knight1y">knight1y</a> 🌚
     <br />
     <br />
-    <a href="https://rand0m.ai">View Demo</a>
+    <a href="https://randomknights.ai">View Demo</a>
     ·
     <a href="https://github.com/random-knights/.github/tree/main/READMORE">View Docs</a>
     ·
@@ -46,8 +46,8 @@ The objective of our work is to demonstrate the direct impact of technology, bot
 - Built with:
   - Maximum Family Effort
   - Rand0m AI Standard : E+ w/ AiEDs
-  - [Randomly.Engineering](https://randomly.engineering)
-  - [Knightly.Engineering](https://knightly.engineering)
+  - [Random1y](https://randomknights.ai/random1y)
+  - [Knight1y](https://randomknights.ai/knight1y)
   - Node.js, Flutter and Dart
   - Apache Hive
     - (Firebase Data Connect **coming soon**)
@@ -127,7 +127,7 @@ follow our progress on [GitHub @ Random Knights](https://github.com/random-knigh
 | Name        | :chipmunk: | Version  |             Description             |
 | ----------- | :--------: | :------: | :---------------------------------: |
 | Earth+      |     🌎     |  v1.2.1  |          Earth + Ai Impact          |
-| AiEDs       |     ⚡     |  v2.5.0  |        AI Energy Disclosure         |
+| AiEDs       |     ⚡     |  v2.5.1  |        AI Energy Disclosure         |
 | AI for Good |     ❤️     | &middot; | (ITU) &middot; (UN) Recommendations |
 
 <!-- STANDARD:END -->
@@ -280,7 +280,7 @@ Energy and carbon are modeled estimates. Tree-Time and equivalents are education
 
 ## <span style="color:#555555"><u> **CONTACT** </u></span>
 
-If any issues arise, please draft a strongly worded email and <u>**never**</u> send it to: **admin@rand0m.ai**
+If any issues arise, please draft a strongly worded email and <u>**never**</u> send it to: **support@randomknights.ai**
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -535,7 +535,7 @@ If any issues arise, please draft a strongly worded email and <u>**never**</u> s
 [Perplexity]: https://img.shields.io/badge/Perplexity-b1fec8?style=for-the-badge&logo=perplexity&logoColor=white
 [Perplexity-url]: https://www.perplexity.ai/
 [Rand0mAI]: https://img.shields.io/badge/Rand0m.AI-FF4124?style=for-the-badge
-[Rand0mAI-url]: https://rand0m.ai/
+[Rand0mAI-url]: https://randomknights.ai/
 [HuggingFace]: https://img.shields.io/badge/HuggingFace-b1fec8?style=for-the-badge&logo=huggingface&logoColor=white
 [HuggingFace-url]: https://www.huggingface.co/
 [Ollama]: https://img.shields.io/badge/Ollama-b1fec8?style=for-the-badge&logo=ollama&logoColor=white
