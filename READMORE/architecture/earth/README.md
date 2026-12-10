@@ -1,5 +1,8 @@
 # Earth — how it works
 
+> Update 2026-12-10: the app is Rand0m AI at https://randomknights.ai (rand0m.ai
+> still serves until it lapses in November 2027).
+
 > The living globe at the heart of rand0m.ai.
 
 This document covers the four public-facing layers of the Earth feature: the six spheres that organize the data, the Planet Health Score, the live data layers and their sources, and the rendering approach. For research discussions and data proposals, see the [xyz-earth repository](https://github.com/random-knights/xyz-earth) and its [Discussions](https://github.com/random-knights/xyz-earth/discussions).
